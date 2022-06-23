@@ -1,4 +1,4 @@
-## Challenge
+# Challenge
 
 > by,
 >
@@ -7,7 +7,7 @@
 Program a palletizing robot to stack the boxes moving through the
 conveyor belt.
 
-# Objectives:
+## Objectives:
 
 -   Hands on Robot Studio
 
