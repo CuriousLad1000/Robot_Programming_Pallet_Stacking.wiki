@@ -23,5 +23,5 @@
 
 4.  [Robot programming and programming Logic](./Robot-programming-Logic)
 
--  [programming Logic](./Robot-programming-Logic#logic)
+-  [Programming Logic](./Robot-programming-Logic#logic)
 -  [Flow Diagram](./Robot-programming-Logic#flow-diagram)
